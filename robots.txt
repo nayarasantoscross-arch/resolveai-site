@@ -1,0 +1,67 @@
+User-agent: *
+Allow: /
+Disallow: /tools/
+Disallow: /conteudo/
+Disallow: /prototipo/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /tools/
+Disallow: /conteudo/
+Disallow: /prototipo/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /tools/
+Disallow: /conteudo/
+Disallow: /prototipo/
+
+User-agent: Applebot
+Allow: /
+Disallow: /tools/
+Disallow: /conteudo/
+Disallow: /prototipo/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /tools/
+Disallow: /conteudo/
+Disallow: /prototipo/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /tools/
+Disallow: /conteudo/
+Disallow: /prototipo/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /tools/
+Disallow: /conteudo/
+Disallow: /prototipo/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /tools/
+Disallow: /conteudo/
+Disallow: /prototipo/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /tools/
+Disallow: /conteudo/
+Disallow: /prototipo/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /tools/
+Disallow: /conteudo/
+Disallow: /prototipo/
+
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /tools/
+Disallow: /conteudo/
+Disallow: /prototipo/
+
+Sitemap: https://resolvebotai.com/sitemap.xml
