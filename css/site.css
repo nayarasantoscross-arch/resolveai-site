@@ -177,3 +177,6 @@ background:radial-gradient(110% 80% at 85% 110%,#127F86 0%,transparent 55%),line
 .socia>div{min-width:0}
 @media (max-width:400px){.socia{padding:16px;gap:12px}.mono{width:44px;height:44px;font-size:18px}}
 .socias>.socia{min-width:0}@media (max-width:620px){.socias{grid-template-columns:minmax(0,1fr)}}
+
+.duas.alto{align-items:start}
+@media(min-width:900px){.duas .passos{grid-template-columns:1fr 1fr}}
