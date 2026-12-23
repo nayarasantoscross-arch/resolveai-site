@@ -180,3 +180,5 @@ background:radial-gradient(110% 80% at 85% 110%,#127F86 0%,transparent 55%),line
 
 .duas.alto{align-items:start}
 @media(min-width:900px){.duas .passos{grid-template-columns:1fr 1fr}}
+
+.telas{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:28px}.telas figure{margin:0}.telas img{width:100%;height:auto;display:block;border-radius:22px;border:1px solid #D5DCE6;box-shadow:0 14px 34px rgba(20,29,51,.14)}.telas figcaption{margin-top:14px;font-weight:600}.logo-caso{width:min(411px,100%);height:auto;background:#F6F1E8;padding:26px;border-radius:16px;box-sizing:border-box}@media(max-width:760px){.telas{grid-template-columns:1fr;max-width:340px;margin-inline:auto}}
